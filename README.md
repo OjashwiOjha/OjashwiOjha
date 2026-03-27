@@ -48,3 +48,8 @@
 ## 📫 Connect with me
 LinkedIn: https://www.linkedin.com/in/ojashwi-ojha  
 Email: ojashwiojhaji@gmail.com
+
+---
+
+## 📊 GitHub Stats
+![Ojashwi's GitHub stats](https://github-readme-stats.vercel.app/api?username=OjashwiOjha&show_icons=true&theme=radical)
